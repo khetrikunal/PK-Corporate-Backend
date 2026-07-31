@@ -8,6 +8,7 @@ import com.pkcorporate.service.CloudinaryAssetService;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.boot.CommandLineRunner;
+import org.springframework.core.annotation.Order;
 import org.springframework.core.env.Environment;
 import org.springframework.stereotype.Component;
 import org.springframework.transaction.annotation.Transactional;
@@ -48,6 +49,7 @@ import java.util.Map;
  * </ul>
  */
 @Component
+@Order(1)                   // Must run BEFORE CloudinaryImageMigration (@Order(2))
 @RequiredArgsConstructor
 @Slf4j
 public class ProductSeeder implements CommandLineRunner {
