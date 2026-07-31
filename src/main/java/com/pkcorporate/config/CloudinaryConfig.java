@@ -9,13 +9,13 @@ import org.springframework.context.annotation.Configuration;
 @Configuration
 public class CloudinaryConfig {
 
-    @Value("${CLOUDINARY_CLOUD_NAME:g8jsnszd}")
+    @Value("${CLOUDINARY_CLOUD_NAME}")
     private String cloudName;
 
-    @Value("${CLOUDINARY_API_KEY:926332759138883}")
+    @Value("${CLOUDINARY_API_KEY}")
     private String apiKey;
 
-    @Value("${CLOUDINARY_API_SECRET:phOgfY1EFMVuNLQYBE9FoJdN8-k}")
+    @Value("${CLOUDINARY_API_SECRET}")
     private String apiSecret;
 
 
